@@ -385,8 +385,8 @@ const MENU=[
   ["Beef Fillet Steak Sandwich","ساندوتش ستيك فيليه",395,"Grilled beef fillet steak","ستيك فيليه لحم مشوي"]]},
  {id:"pizza",g:"food",en:"Pizza",ar:"البيتزا",img:"pizza",items:[
   ["Margherita","مارجريتا",250],["Quattro Formaggi","كواترو فورماجي",285],["Pepperoni","بيبروني",300],
-  ["Truffle Mushroom","مشروم ترافل",320],["Chicken Ranch","تشيكن رانش",300],["Chicken BBQ","تشيكن باربكيو",300],
-  ["Smoked Salmon","سالمون مدخن",380],["Tuna","تونة",295]]},
+  ["Truffle Mushroom","مشروم ترافل",320],["Chicken Ranch","تشيكن رانش",320],["Chicken BBQ","تشيكن باربكيو",300],
+  ["Smoked Salmon","سالمون مدخن",395],["Tuna","تونة",295]]},
  {id:"feteer",g:"food",en:"Feteer",ar:"الفطير",img:"feteer",items:[
   ["Mixed Cheese Feteer","فطيرة جبن مشكل",240],["Hot Dog Feteer","فطيرة هوت دوج",260],["Pastrami Feteer","فطيرة بسطرمة",290],
   ["Pastrami & Kiri Feteer","فطيرة بسطرمة وكيري",340],["Oriental Sausage Feteer","فطيرة سجق شرقي",295],["Oriental Sausage & Kiri Feteer","فطيرة سجق وكيري",345],
@@ -445,7 +445,7 @@ const MENU=[
   ["Turkish Coffee Single","قهوة تركي سنجل",60],["Turkish Coffee Double","قهوة تركي دبل",80],["French Coffee","قهوة فرنساوي",90],
   ["Nescafé Black","نسكافيه بلاك",70],["Nescafé Milk","نسكافيه باللبن",105],["Espresso","إسبريسو",70],["Americano","أمريكانو",90],
   ["Latte","لاتيه",120],["Cappuccino","كابتشينو",105],["Flat White","فلات وايت",105],["Cortado","كورتادو",95],["Macchiato","ماكياتو",95],
-  ["Brown Belgian Mocha","موكا بلجيكي",175],["White Belgian Mocha","وايت موكا بلجيكي",175],["Spanish Latte","سبانش لاتيه",160],["Pistachio Latte","لاتيه فستق",185]]},
+  ["Brown Belgian Mocha","موكا بلجيكي",175],["White Belgian Mocha","وايت موكا بلجيكي",175],["Spanish Latte","سبانش لاتيه",160],["Pistachio Latte","لاتيه فستق",185],["Tiramisu Latte","لاتيه تيراميسو",195]]},
  {id:"iced-coffee",g:"drinks",en:"Iced Coffee",ar:"القهوة المثلجة",img:"icedcoffee",tall:1,items:[
   ["Iced Americano","آيس أمريكانو",100],["Iced Latte","آيس لاتيه",135],["Iced Cappuccino","آيس كابتشينو",125],["Iced Belgian Mocha","آيس موكا بلجيكي",185],
   ["Iced White Belgian Mocha","آيس وايت موكا بلجيكي",185],["Iced Spanish Latte","آيس سبانش لاتيه",175],["Iced Pistachio Latte","آيس لاتيه فستق",195]]},
@@ -453,11 +453,11 @@ const MENU=[
   ["Latte Frappe","فرابيه لاتيه",155],["Spanish Coffee Frappe","فرابيه سبانش",190],["Vanilla Coffee Frappe","فرابيه فانيليا",195],
   ["Caramel Coffee Frappe","فرابيه كراميل",175],["Mocha Coffee Frappe","فرابيه موكا",180],["White Mocha Coffee Frappe","فرابيه وايت موكا",180]]},
  {id:"matcha",g:"drinks",en:"Matcha",ar:"الماتشا",img:"matcha",tall:1,items:[
-  ["Matcha Latte","ماتشا لاتيه",155],["Matcha Spanish Latte","ماتشا سبانش لاتيه",180],["Strawberry Cloud Matcha","ستروبيري كلاود ماتشا",190],
+  ["Matcha Latte","ماتشا لاتيه",155],["Matcha Spanish Latte","ماتشا سبانش لاتيه",180],["Strawberry Cloud Matcha","ستروبيري كلاود ماتشا",190],["Mango Cloud Matcha","مانجو كلاود ماتشا",190],["Mixed Berries Cloud Matcha","ميكس بيري كلاود ماتشا",190],
   ["Iced Matcha Latte","آيس ماتشا لاتيه",170],["Iced Matcha Spanish Latte","آيس ماتشا سبانش لاتيه",190]]},
  {id:"non-coffee",g:"drinks",en:"Non-Coffee Drinks",ar:"مشروبات بدون قهوة",img:"noncoffee",tall:1,items:[
   ["Tea (Various Flavours)","شاي (نكهات متنوعة)",60],["Herbs Mix","أعشاب مشكلة",110],["Milk Tea","شاي باللبن",85],["Iced Chocolate","آيس شوكليت",165],
-  ["Chai Latte","شاي لاتيه",120],["Iced Chai Latte","آيس شاي لاتيه",140],["Belgian Hot Chocolate","هوت شوكليت بلجيكي",170],["Hot Apple Cider","هوت سايدر تفاح",120]]},
+  ["Chai Latte","شاي لاتيه",120],["Iced Chai Latte","آيس شاي لاتيه",140],["Belgian Hot Chocolate","هوت شوكليت بلجيكي",170],["Tiramisu Hot Chocolate","هوت شوكليت تيراميسو",195],["Hot Apple Cider","هوت سايدر تفاح",120]]},
  {id:"juices",g:"drinks",en:"Juices & Cocktails",ar:"العصائر والكوكتيل",img:"juices",tall:1,items:[
   ["Fresh Orange Juice","عصير برتقال فريش",90],["Mango Juice","عصير مانجو",130],["Guava Juice","عصير جوافة",90],["Strawberry Juice","عصير فراولة",120],
   ["Watermelon Juice","عصير بطيخ",100],["Lemon Mint Juice","ليمون نعناع",85],["Banana Milk","موز باللبن",120],["Avocado Honey","أفوكادو بالعسل",195],
